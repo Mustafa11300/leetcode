@@ -74,6 +74,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Mustafa11300/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mustafa11300/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Mustafa11300/leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mustafa11300/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Mustafa11300/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Mustafa11300/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mustafa11300/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -331,6 +332,7 @@
 | [3499-maximize-active-section-with-trade-i](https://github.com/Mustafa11300/leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Mustafa11300/leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Mustafa11300/leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mustafa11300/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Mustafa11300/leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Segment Tree
 |  |
